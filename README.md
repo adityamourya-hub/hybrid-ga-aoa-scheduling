@@ -20,7 +20,7 @@ benchmarked against the exact optimum.
 
 ---
 
-## The idea in 30 seconds
+## 
 
 Every evening, Indian homes switch on everything at once: lights, cooking, the geyser,
 the washing machine, the e-scooter charger. That creates a sharp **evening peak**,
