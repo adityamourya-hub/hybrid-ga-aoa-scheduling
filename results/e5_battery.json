@@ -1,0 +1,205 @@
+{
+ "size": {
+  "S1": {
+   "capacity": 0.0,
+   "true_cost": 187.6,
+   "peak": 2.45,
+   "throughput": 0.0
+  },
+  "S2": [
+   {
+    "capacity": 2.5,
+    "true_cost": 195.5548164819945,
+    "energy_cost": 184.02650969529088,
+    "wear": 11.5283067867036,
+    "peak": 1.5500000000000096,
+    "throughput": 7.378116343490304,
+    "F": 0.6061872461771383
+   },
+   {
+    "capacity": 5.0,
+    "true_cost": 197.86766011635066,
+    "energy_cost": 183.8655974289048,
+    "wear": 14.002062687445868,
+    "peak": 1.4284237726098192,
+    "throughput": 8.961320119965356,
+    "F": 0.592742627166583
+   },
+   {
+    "capacity": 7.5,
+    "true_cost": 204.153913746116,
+    "energy_cost": 185.45446629318167,
+    "wear": 18.699447452934315,
+    "peak": 1.3372837924407464,
+    "throughput": 11.967646369877961,
+    "F": 0.587586847025137
+   },
+   {
+    "capacity": 10.0,
+    "true_cost": 205.49181346818065,
+    "energy_cost": 185.35339708662968,
+    "wear": 20.138416381550968,
+    "peak": 1.4143277002204258,
+    "throughput": 12.888586484192619,
+    "F": 0.5806220243985517
+   },
+   {
+    "capacity": 12.5,
+    "true_cost": 209.62402244212277,
+    "energy_cost": 186.67910587480804,
+    "wear": 22.944916567314717,
+    "peak": 1.2926568077511513,
+    "throughput": 14.684746603081418,
+    "F": 0.5746886887350443
+   },
+   {
+    "capacity": 15.0,
+    "true_cost": 215.16233886813117,
+    "energy_cost": 188.08932959694218,
+    "wear": 27.073009271188987,
+    "peak": 1.2100775193798474,
+    "throughput": 17.32672593356095,
+    "F": 0.5697373885454253
+   }
+  ],
+  "S3": [
+   {
+    "capacity": 2.5,
+    "true_cost": 190.64771814404435,
+    "energy_cost": 182.4132132963989,
+    "wear": 8.234504847645429,
+    "peak": 1.55,
+    "throughput": 5.270083102493075,
+    "F": 0.629849260170335
+   },
+   {
+    "capacity": 5.0,
+    "true_cost": 192.49460824572927,
+    "energy_cost": 182.57273324572927,
+    "wear": 9.921875,
+    "peak": 1.4696733621175149,
+    "throughput": 6.35,
+    "F": 0.627037600850757
+   },
+   {
+    "capacity": 7.5,
+    "true_cost": 195.55513386990805,
+    "energy_cost": 183.13325886990805,
+    "wear": 12.421874999999998,
+    "peak": 1.4755303172517371,
+    "throughput": 7.949999999999999,
+    "F": 0.6240558227794847
+   },
+   {
+    "capacity": 10.0,
+    "true_cost": 195.55513386990805,
+    "energy_cost": 183.13325886990805,
+    "wear": 12.421874999999998,
+    "peak": 1.475530317251737,
+    "throughput": 7.949999999999999,
+    "F": 0.6240558227794847
+   },
+   {
+    "capacity": 12.5,
+    "true_cost": 195.55513386990802,
+    "energy_cost": 183.13325886990802,
+    "wear": 12.421875,
+    "peak": 1.4755303172517367,
+    "throughput": 7.95,
+    "F": 0.6240558227794846
+   },
+   {
+    "capacity": 15.0,
+    "true_cost": 195.55513386990805,
+    "energy_cost": 183.13325886990805,
+    "wear": 12.421874999999998,
+    "peak": 1.4755303172517371,
+    "throughput": 7.949999999999999,
+    "F": 0.6240558227794847
+   }
+  ]
+ },
+ "cost": [
+  {
+   "cost_per_kwh": 2500,
+   "c_deg": 0.2604166666666667,
+   "base_true_cost": 186.19927454347908,
+   "base_peak": 1.4284237726098226,
+   "base_throughput": 8.961320119965363,
+   "cost_only_true_cost": 171.5749013157895,
+   "cost_only_throughput": 12.01578947368421,
+   "saving_per_year": 1377.911019736829
+  },
+  {
+   "cost_per_kwh": 5000,
+   "c_deg": 0.5208333333333334,
+   "base_true_cost": 188.4274934603886,
+   "base_peak": 1.4317104420243434,
+   "base_throughput": 8.912821261319452,
+   "cost_only_true_cost": 173.265548245614,
+   "cost_only_throughput": 4.005263157894737,
+   "saving_per_year": 760.824890350883
+  },
+  {
+   "cost_per_kwh": 7500,
+   "c_deg": 0.78125,
+   "base_true_cost": 190.7485406638572,
+   "base_peak": 1.4317104420243434,
+   "base_throughput": 8.912821261319454,
+   "cost_only_true_cost": 174.30858552631577,
+   "cost_only_throughput": 4.005263157894737,
+   "saving_per_year": 380.116282894743
+  },
+  {
+   "cost_per_kwh": 10000,
+   "c_deg": 1.0416666666666667,
+   "base_true_cost": 193.06958786732582,
+   "base_peak": 1.4317104420243434,
+   "base_throughput": 8.912821261319452,
+   "cost_only_true_cost": 175.35,
+   "cost_only_throughput": 0.0,
+   "saving_per_year": 0.0
+  },
+  {
+   "cost_per_kwh": 15000,
+   "c_deg": 1.5625,
+   "base_true_cost": 192.49460824572927,
+   "base_peak": 1.4696733621175149,
+   "base_throughput": 6.35,
+   "cost_only_true_cost": 175.35,
+   "cost_only_throughput": 0.0,
+   "saving_per_year": 0.0
+  },
+  {
+   "cost_per_kwh": 20000,
+   "c_deg": 2.0833333333333335,
+   "base_true_cost": 192.27021134472187,
+   "base_peak": 1.5594940867279898,
+   "base_throughput": 5.1499999999999995,
+   "cost_only_true_cost": 175.35,
+   "cost_only_throughput": 0.0,
+   "saving_per_year": 0.0
+  },
+  {
+   "cost_per_kwh": 25000,
+   "c_deg": 2.6041666666666665,
+   "base_true_cost": 194.95250301138856,
+   "base_peak": 1.5594940867279898,
+   "base_throughput": 5.1499999999999995,
+   "cost_only_true_cost": 175.35,
+   "cost_only_throughput": 0.0,
+   "saving_per_year": 0.0
+  },
+  {
+   "cost_per_kwh": 30000,
+   "c_deg": 3.125,
+   "base_true_cost": 192.6585145429363,
+   "base_peak": 1.7,
+   "base_throughput": 3.2674515235457067,
+   "cost_only_true_cost": 175.35,
+   "cost_only_throughput": 0.0,
+   "saving_per_year": 0.0
+  }
+ ],
+ "s1_cost_only": 175.35
+}
