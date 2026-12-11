@@ -1,6 +1,6 @@
 <div align="center">
 
-# ⚡ Hybrid GA–AOA Smart-Home Scheduler
+#  Hybrid GA–AOA Smart-Home Scheduler
 
 **Tell it what you need to run tomorrow. It tells you *when* to run it, and when to charge
 your home battery, so the bill and the evening peak both come down.**
