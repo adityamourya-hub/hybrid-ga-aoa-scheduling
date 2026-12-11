@@ -343,11 +343,52 @@ def fig5_10(e5):
     save(fig, "fig5_10_battery_size.png")
 
 
+def fig0_overview(e1):
+    """One-glance summary for the README: before / after load and the daily cost and peak."""
+    base = e1["baseline"]["rules_tod"]
+    s1 = e1["milp"]["S1|rules_tod"]
+    s3 = e1["milp"]["S3|rules_tod"]
+    cases = [("Today", C_UNSCHED, base["cost"], base["peak"]),
+             ("Smart plan", C_GA, s1["true_cost"], s1["peak"]),
+             ("Plan + battery", C_HYB, s3["true_cost"], s3["peak"])]
+    fig = plt.figure(figsize=(11, 3.9))
+    gs = fig.add_gridspec(2, 2, width_ratios=[2.4, 1], hspace=0.7, wspace=0.28)
+    ax = fig.add_subplot(gs[:, 0])
+    shade_tariff(ax, "rules_tod")
+    step(ax, base["load"], color=C_UNSCHED, lw=2.0, label="Today: everything runs when you want it")
+    step(ax, s1["load"], color=C_GA, lw=2.0, label="Smart plan: appliances moved to better hours")
+    step(ax, s3["imp"], color=C_HYB, lw=2.2, label="Plan + 5 kWh battery: power drawn from the grid")
+    ax.text(13, 0.12, "cheap hours (-20 %)", ha="center", fontsize=7.5, color="#7a6420")
+    ax.text(20, 0.12, "peak price (+20 %)", ha="center", fontsize=7.5, color="#8a3a3f")
+    ax.set_ylim(0, 4.4)
+    ax.set_ylabel("Power drawn (kW)")
+    ax.set_title("One Delhi household, one day, Time-of-Day tariff", loc="left")
+    hour_axis(ax)
+    ax.legend(loc="upper left", fontsize=7.5)
+    for row, (key, unit, fmt, title) in enumerate((("cost", "Rs/day", "Rs {:.0f}", "Daily cost (incl. battery wear)"),
+                                                   ("peak", "kW", "{:.2f} kW", "Highest draw from the grid"))):
+        bx = fig.add_subplot(gs[row, 1])
+        vals = [c[2] if key == "cost" else c[3] for c in cases]
+        bars = bx.barh(range(3), vals, color=[c[1] for c in cases], height=0.62)
+        bx.set_yticks(range(3))
+        bx.set_yticklabels([c[0] for c in cases], fontsize=8)
+        bx.invert_yaxis()
+        bx.set_title(title, fontsize=9, loc="left")
+        bx.grid(visible=False)
+        bx.set_xticks([])
+        bx.spines["bottom"].set_visible(False)
+        bx.set_xlim(0, max(vals) * 1.35)
+        for b_, v in zip(bars, vals):
+            bx.text(v, b_.get_y() + b_.get_height() / 2, " " + fmt.format(v), va="center", fontsize=8)
+    save(fig, "fig0_overview.png")
+
+
 def main():
     print("Drawing figures from ./results")
     e1 = load_json("e1_baseline_milp.json") if have("e1_baseline_milp.json") else None
     e2 = load_json("e2_comparison.json") if have("e2_comparison.json") else None
     if e1:
+        fig0_overview(e1)
         fig3_2(e1)
         fig5_2(e1)
         fig5_3(e1)
