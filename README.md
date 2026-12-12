@@ -135,6 +135,15 @@ python -m pytest -q                      # 21 checks against the report's number
 No need to run anything to look around: `results/` and `figures/` already hold a
 complete run (30 seeds per point).
 
+<details open><summary>What that looks like on a fresh clone (re-run 2026-12-12, 2-core Linux box, 2 min 21 s)</summary>
+
+![Fresh run](figures/demo_run_log.png)
+
+Every MILP optimum and algorithm gap above matches `results/`. All 21 tests that check the report's
+numbers pass on the regenerated results.
+
+</details>
+
 ### 🏡 Plan your own home
 
 ```python
