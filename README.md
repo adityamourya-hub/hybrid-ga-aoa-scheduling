@@ -300,3 +300,7 @@ Netaji Subhas University of Technology (NSUT), New Delhi, December 2026.
 <div align="center">
 <sub>If this helped you schedule smarter, a ⭐ on the repo is appreciated.</sub>
 </div>
+
+<!-- portfolio-context -->
+**Research track — Dynamics.** Constrained optimization of household energy scheduling against numerical baselines. [Research index](https://github.com/adityamourya-hub).
+<!-- /portfolio-context -->
